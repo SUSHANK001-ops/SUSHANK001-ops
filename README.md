@@ -1,13 +1,6 @@
 <div align="center">
 
-```text
-███████╗██╗   ██╗███████╗██╗  ██╗ █████╗ ███╗   ██╗██╗  ██╗
-██╔════╝██║   ██║██╔════╝██║  ██║██╔══██╗████╗  ██║██║ ██╔╝
-███████╗██║   ██║███████╗███████║███████║██╔██╗ ██║█████╔╝ 
-╚════██║██║   ██║╚════██║██╔══██║██╔══██║██║╚██╗██║██╔═██╗ 
-███████║╚██████╔╝███████║██║  ██║██║  ██║██║ ╚████║██║  ██╗
-╚══════╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝
-```
+# Sushanka Lamichhane
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38B2AC&center=true&vCenter=true&width=600&lines=Full-Stack+%2B+DevOps+Engineer+%F0%9F%9A%80;Architecting+Real-Time+Systems+%E2%9A%A1;CI%2FCD+%C2%B7+Cloud+%C2%B7+Infrastructure;React+%C2%B7+Node.js+%C2%B7+Docker;Building+from+Pokhara%2C+Nepal+%F0%9F%87%B3%F0%9F%87%B5" alt="Typing SVG" />
 
